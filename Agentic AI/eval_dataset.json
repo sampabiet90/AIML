@@ -1,0 +1,27 @@
+
+[
+  {
+    "endpoint": "/chat",
+    "question": "Which region had the highest sales in March?",
+    "expected_tool": "sales_by_region",
+    "expected_answer_contains": ["North", "1200"]
+  },
+  {
+    "endpoint": "/report",
+    "question": "What months are available?",
+    "expected_tool": "list_report_months",
+    "expected_answer_contains": ["February", "March"]
+  },
+  {
+    "endpoint": "/report",
+    "question": "Compare March and February sales",
+    "expected_tool": "compare_months",
+    "expected_answer_contains": ["March", "February", "2700", "1800"]
+  },
+  {
+    "endpoint": "/report",
+    "question": "What are North's sales in March?",
+    "expected_tool": "sales_by_region_and_month",
+    "expected_answer_contains": ["North", "March", "1,200"]
+  }
+]
